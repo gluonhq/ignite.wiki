@@ -1,10 +1,10 @@
 ```java
 @SpringBootApplication
 @ComponentScan("com.gluonhq.ignite.spring")
-public class SpringIgniteDemoApplication extends Application implements ExampleApp {
+public class SpringBootApplication extends Application implements ExampleApp {
 
 	public static void main(String[] args) {
-		Application.launch(SpringIgniteDemoApplication.class, args);
+		Application.launch(SpringBootApplication.class, args);
 	}
 
 	@Autowired
@@ -14,7 +14,7 @@ public class SpringIgniteDemoApplication extends Application implements ExampleA
 
 	@Override
 	public void start(Stage stage) throws IOException {
-		context.init( () -> SpringApplication.run(SpringIgniteDemoApplication.class));
+		context.init( () -> SpringApplication.run(SpringBootApplication.class));
 		fxmlLoader.setLocation(getViewLocation());
                 Parent view = fxmlLoader.load();
 
